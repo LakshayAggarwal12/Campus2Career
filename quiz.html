@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Career Quiz | Career Roadmap</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">CareerRoadmap</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#">Roadmaps</a>
+    <a href="quiz.html">Career Quiz</a>
+    <a href="login.html" class="nav-btn">Login</a>
+  </div>
+</nav>
+
+<section class="quiz-section">
+  <h2>Career Guidance Quiz</h2>
+  <p>Answer these simple questions to find your best career path</p>
+
+  <div class="quiz-box">
+    
+    <label>1. Which subject do you enjoy most?</label>
+    <select id="q1">
+      <option value="">Select</option>
+      <option value="web">Web Development</option>
+      <option value="data">Data & Math</option>
+      <option value="hardware">Electronics & Hardware</option>
+    </select>
+
+    <label>2. What do you prefer?</label>
+    <select id="q2">
+      <option value="">Select</option>
+      <option value="logic">Problem Solving</option>
+      <option value="design">Designing UI</option>
+      <option value="security">Security & Networking</option>
+    </select>
+
+    <label>3. What is your career goal?</label>
+    <select id="q3">
+      <option value="">Select</option>
+      <option value="job">High Paying Job</option>
+      <option value="research">Research & AI</option>
+      <option value="startup">Startup & Freelancing</option>
+    </select>
+
+    <button onclick="showCareer()">Submit Quiz</button>
+
+    <div id="resultBox" class="result-box"></div>
+
+  </div>
+</section>
+
+</body>
+<script src="js/script.js"></script>
+</html>
